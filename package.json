@@ -52,9 +52,9 @@
     "deploy:status": "bash scripts/deploy-secure-build.sh status"
   },
   "devDependencies": {
-    "@bytecodealliance/jco-transpile": "0.12.1",
-    "agent-browser": "^0.34.0",
-    "playwright": "^1.62.1",
+    "@bytecodealliance/jco-transpile": "0.25.0",
+    "agent-browser": "^0.45.0",
+    "playwright": "^1.65.2",
     "puppeteer-core": "^25.8.0",
     "typescript": "^5.9.3"
   },
