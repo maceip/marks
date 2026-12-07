@@ -55,7 +55,7 @@
     "@bytecodealliance/jco-transpile": "0.12.1",
     "agent-browser": "^0.34.0",
     "playwright": "^1.62.1",
-    "puppeteer-core": "^25.8.0",
+    "puppeteer-core": "^26.0.0",
     "typescript": "^5.9.3"
   },
   "allowScripts": {
