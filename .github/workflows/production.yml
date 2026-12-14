@@ -403,7 +403,7 @@ jobs:
           github.event_name == 'workflow_dispatch' &&
           steps.request.outputs.operation == 'deploy' &&
           steps.impact.outputs.should_deploy == 'true'
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # immutable action revision
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # immutable action revision
         with:
           toolchain: 1.88.0
           components: clippy, rustfmt
